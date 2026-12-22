@@ -83,5 +83,9 @@ RJ stands for Registered Jack
 | RJ-45 ports are cheaper | SFP ports are expensive |
 | Emit/Leak faint signal outside the cable, which can be copied (security risk) | Does not emit any signal outside the cable (No security risk) |
 
+# Packet Tracer Lab 2: 
+<img width="1470" height="565" alt="image" src="https://github.com/user-attachments/assets/8dd0c7de-3add-4280-9363-7f12ad84d1eb" />
+
+
 ### Source \- [Free CCNA v1.1 200-301 \| Complete Course 2026](https://youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ&si=SnCJ8g7rp72bQQzE)
 
