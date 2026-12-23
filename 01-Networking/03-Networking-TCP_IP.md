@@ -26,7 +26,7 @@
 
 # TCP/IP Model
 
-\[TCP/IP MODEL PICTURE\]
+<img width="515" height="388" alt="image" src="https://github.com/user-attachments/assets/90fa954c-ccd9-4c78-9554-2d6cda59a381" />
 
 ### Physical Layer
 
@@ -75,4 +75,13 @@
 * Network infrastructure devices (routers, switches) dont care about application layer details  
   * They just move messages across the network  
   * Only the communicating hosts interpret the data
+
+# PDUs
+<img width="1034" height="668" alt="Screenshot 2026-12-23 at 1 09 55 PM" src="https://github.com/user-attachments/assets/f35f460e-1c4c-4b57-9f7c-17edfe202876" />
+
+
+# Encapsulation and Decapsulation 
+<img width="1470" height="495" alt="Screenshot 2026-12-23 at 1 09 32 PM" src="https://github.com/user-attachments/assets/4374b958-0253-4b03-a9d2-b3d33ab62332" />
+
+### Source \- [Free CCNA v1.1 200-301 \| Complete Course 2026](https://youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ&si=SnCJ8g7rp72bQQzE)
 
